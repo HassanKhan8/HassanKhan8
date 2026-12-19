@@ -23,12 +23,13 @@ Here are some ideas to get you started:
 ---
 
 ## 🧑‍💻 About Me
-Final-semester **Computer Science** student specializing in:
+Graduated Software Engineer specializing in:
 
 - Machine Learning & Deep Learning  
 - Computer Vision (YOLOv8, Segmentation, OpenCV)  
 - NLP Pipelines & Text Classification  
-- Predictive Modeling & Decision Systems  
+- Predictive Modeling & Decision Systems
+- Full Stack Projects
 
 I focus on building **practical, scalable, and impactful** AI solutions for real-world applications.
 
@@ -38,8 +39,9 @@ I focus on building **practical, scalable, and impactful** AI solutions for real
 
 - **Languages:** Python · C++
 - **AI/ML:** PyTorch · TensorFlow · Scikit-learn · YOLOv8 · OpenCV · NLTK  
-- **Database:** MySQL
+- **Database:** MySQL · PostgreSQL
 - **Tools:** VS Code · Google Colab · Spyder · Jupyter Notebook
+- **AI Assisted Tools:** Cursor · Antigravity · Claude · Gemini
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,mysql" />
@@ -56,6 +58,7 @@ I focus on building **practical, scalable, and impactful** AI solutions for real
 - **Movie Sentiment Analysis (NLP)** – Text classification pipeline for movie review polarity detection.
 - **Bottle Defect Detection System** – Implemented image processing techniques, ensuring efficient inspection without using deep learning.
 - **AI Assignment Guide** – A GenAI tool that guides students with steps, examples and hints instead of giving direct answers.
+- **AutoScrutiny** – Streamlined the manual scrutiny workflow through automation, cutting down review time and boosting overall accuracy.
 
 ---
 
@@ -74,7 +77,7 @@ I focus on building **practical, scalable, and impactful** AI solutions for real
 
 - Build AI-driven products for health, safety, and automation  
 - Work in deep learning research and applied machine learning  
-- Contribute to impactful, production-grade ML systems  
+- Contribute to impactful, production-grade AI systems  
 
 ---
 
@@ -93,6 +96,11 @@ I focus on building **practical, scalable, and impactful** AI solutions for real
   <a href="https://muhammad-hassan-khan-portfolio.netlify.app">
     <img src="https://skillicons.dev/icons?i=webflow" width="40px" />
   </a>
+  
+  <a href="linkedin.com/in/muhammad-hassan-khan-48944a450">
+    <img src="https://skillicons.dev/icons?i=webflow" width="40px" />
+  </a>
+  
 </p>
 
 ---
