@@ -96,9 +96,10 @@ I focus on building **practical, scalable, and impactful** AI solutions for real
   <a href="https://muhammad-hassan-khan-portfolio.netlify.app">
     <img src="https://skillicons.dev/icons?i=webflow" width="40px" />
   </a>
+    &nbsp;&nbsp;&nbsp;
   
-  <a href="linkedin.com/in/muhammad-hassan-khan-48944a450">
-    <img src="https://skillicons.dev/icons?i=webflow" width="40px" />
+  <a href="https://linkedin.com/in/muhammad-hassan-khan-48944a450">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40px" />
   </a>
   
 </p>
